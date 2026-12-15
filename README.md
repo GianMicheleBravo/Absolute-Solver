@@ -1,5 +1,5 @@
 # Absolute-Solver
-Overwrite every file within a directory recursively, making it unrecoverable. Within this documentation, we refer to this as "solving" the directory, following the Murder Drones show that inspired this script. This tool is meant as a way prank your friends and/or to help you learn how computers work, not as a secure application or malware.
+Overwrite every file within a directory (and its subdirectories) recursively, making then unrecoverable. Within this documentation, we refer to this as "solving" the file/directory, following the Murder Drones show that inspired this script. This tool is meant as a way prank your friends and/or to help you learn how computers work, not as a secure application or malware.
 
 ## Usage:
 1. Have a way to compile and execute C code on your computer.
