@@ -39,7 +39,7 @@ After solving, the directory looks almost the same. The only visual difference, 
 
 <img width="404" height="420" alt="image" src="https://github.com/user-attachments/assets/151d29f5-47cd-4b2b-b028-c2a3cd569485" />
 
-Let us **open the image with a text editor** to try understanding it better. How can a text editor read an image? Well, on your computer, the image is just a sequence of bytes. The text editor, when given these image, interprets these bytes as letters, numbers, and other symbols (for example, using an [ASCII]((https://en.wikipedia.org/wiki/ASCII)) table). Usually, the bytes within an image are nonsensical when interpreted like this. However, for the image our program "solved," they instead contain a message.
+Let us **open the image with a text editor** to try understanding it better. How can a text editor read an image? Well, on your computer, the image is just a sequence of bytes. The text editor, when given these image, interprets these bytes as letters, numbers, and other symbols (for example, using an [https://en.wikipedia.org/wiki/ASCII](ASCII) table). Usually, the bytes within an image are nonsensical when interpreted like this. However, for the image our program "solved," they instead contain a message.
 
 <img width="1008" height="602" alt="image" src="https://github.com/user-attachments/assets/a9190568-f9e4-48f8-8053-6bf64d61783f" />
 
